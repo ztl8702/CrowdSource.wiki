@@ -1,7 +1,11 @@
 ```
-
+Project
+  Id 
+  string DisplayName
+  string Description
+  List<EntryDefinition> EntryDefinition
+  List<Entry> Entries
 EntryDefinition
-  Id
   string Name
   string DisplayName
   string Description
@@ -11,6 +15,7 @@ EntryDefinition
 
 Entry
   Id
+  EntryDefinition Definition
   string Metadata
   List<FieldCommit> Commits
   Map<StateDefinition, State> State
@@ -59,6 +64,7 @@ Assignment
   AssignmentState State
   AbandonedReason AbandonedReason
   object Score
+  AssignmentResult Result
 
 AssignmentState (Enum)
   Ongoing
@@ -67,6 +73,7 @@ AssignmentState (Enum)
 
 AbandonedReason (Enum)
   CancelledByUser
+  CancelledBySystem
   Timeout
 
 AssignmentResult
@@ -76,5 +83,9 @@ CompletionResult : AssignmentResult
 FlagResult : AssignmentResult
   string FlagReason
 
+
+Queue
+
+QueueManager
 
 ```
