@@ -48,6 +48,7 @@ Task
   Map<InputDefinition, object> inputs
   TaskState State
   TimeDelta Timeout
+  Annotation
 
 TaskState Enum
   Assignable
